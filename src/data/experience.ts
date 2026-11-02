@@ -18,7 +18,7 @@ export const experience = [
         role: "Junior Full-Stack Developer | AI/ML Team",
         company: "Nexus AML",
         duration: "September 2026 - Present",
-        description: "",
+        description: "Train and evaluate machine learning models for financial crime screening. Prepare datasets and analyse model performance to improve results.",
         tags: ["NextJS","Python","AWS"]
     },
 ]
