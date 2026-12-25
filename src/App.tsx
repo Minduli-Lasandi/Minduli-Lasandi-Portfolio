@@ -1,5 +1,6 @@
 import { profile } from './data/profile'
 import Navbar from './components/Navbar'
+import ResearchInterests from './components/ResearchInterests'
 import Hero from './components/Hero'
 import Education from './components/Education'
 import Experience from './components/Experience'
@@ -12,10 +13,11 @@ export default function App() {
       <Navbar />
       <main>
         <Hero />
+        <ResearchInterests />
+        <Publications />
         <Education />
         <Experience />
         <Projects />
-        <Publications />
       </main>
       <footer className="footer">
         <div className="footer-connect">

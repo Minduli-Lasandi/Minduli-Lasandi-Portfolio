@@ -17,6 +17,10 @@ const iconMap: Record<string, { label: string; svg: string }> = {
         label: 'Hugging Face',
         svg: `<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 1C5.925 1 1 5.925 1 12s4.925 11 11 11 11-4.925 11-11S18.075 1 12 1zm-1.5 7.5a1 1 0 100 2 1 1 0 000-2zm3 0a1 1 0 100 2 1 1 0 000-2zm-4.25 4.5s.5 2.5 2.75 2.5 2.75-2.5 2.75-2.5H9.25z"/></svg>`
     },
+    orcid: {
+        label: 'ORCID',
+        svg: `<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="currentColor"/><text x="12" y="16" font-size="11" font-weight="700" text-anchor="middle" fill="#fff">iD</text></svg>`
+    },
     medium: {
         label: 'Medium',
         svg: `<svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.54 12a6.8 6.8 0 01-6.77 6.82A6.8 6.8 0 010 12a6.8 6.8 0 016.77-6.82A6.8 6.8 0 0113.54 12zM20.96 12c0 3.54-1.51 6.42-3.38 6.42-1.87 0-3.39-2.88-3.39-6.42s1.52-6.42 3.39-6.42 3.38 2.88 3.38 6.42M24 12c0 3.17-.53 5.75-1.19 5.75-.66 0-1.19-2.58-1.19-5.75s.53-5.75 1.19-5.75C23.47 6.25 24 8.83 24 12z"/></svg>`
@@ -38,7 +42,7 @@ export default function Hero() {
                     <div className="hero-links">
                         {Object.entries(profile.links).map(([key, url]) => {
                             const icon = iconMap[key]
-                            if (!icon) return null
+                            if (!icon || !url) return null
                             return (
                                 <a key={key} href={url} target="_blank" rel="noopener noreferrer" className="hero-link" title={icon.label}>
                                     <span dangerouslySetInnerHTML={{ __html: icon.svg }} />

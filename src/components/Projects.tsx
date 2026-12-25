@@ -69,12 +69,12 @@ export default function Projects() {
                             </svg>
                             View all on GitHub
                         </a>
-                        <button onClick={() => navigate('/skills')} className="view-all-btn">
+                        {/* <button onClick={() => navigate('/skills')} className="view-all-btn">
                             <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16">
                                 <path d="M12 2a5 5 0 110 10A5 5 0 0112 2zm0 12c5.33 0 8 2.67 8 4v2H4v-2c0-1.33 2.67-4 8-4z" />
                             </svg>
                             Skills & Certifications
-                        </button>
+                        </button> */}
                     </div>
                 </div>
             </div>

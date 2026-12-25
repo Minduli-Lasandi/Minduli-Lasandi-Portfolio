@@ -932,3 +932,10 @@ body {
     display: inline;
   }
 }
+/* Research-focused layout */
+.section { scroll-margin-top: var(--nav-h); }
+.projects-footer a { text-decoration: none; }
+.interests-section { padding-top: 2.5rem; padding-bottom: 2.5rem; }
+.keyword-list { display: flex; flex-wrap: wrap; gap: 0.6rem; list-style: none; }
+.keyword { padding: 0.35rem 0.95rem; border-radius: 100px; background: var(--accent-light); color: var(--accent); font-size: 0.875rem; font-weight: 500; }
+.pub-card { border-left: 4px solid var(--accent); }
