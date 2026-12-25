@@ -1,10 +1,11 @@
 const keywords = [
     'Natural Language Processing',
     'Machine Learning',
-    'LLMs',
+    'Large Language Models',
     'Text Processing',
     'Information Extraction',
     'Text Summarisation',
+    'Optical Character Recognition'
 ]
 export default function ResearchInterests() {
    return (
