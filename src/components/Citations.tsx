@@ -14,5 +14,9 @@ export default function Citations({ doi, url }: { doi?: string; url?: string }) 
     }, [id])
 
     if (count === 0) return null
-    return <span className="pub-year">Cited by {count}</span>
+   return (
+    <span style={{ marginLeft: 'auto', color: 'var(--accent)', fontSize: '0.9rem', fontWeight: 500 }}>
+        Cited by {count}
+    </span>
+)
 }
