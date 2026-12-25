@@ -7,8 +7,8 @@ export const experience = [
         tags: ["Angular", "Typescript", "PL/SQL", "Marble (Internal language at IFS)", "Git Bisecting", "Cypress Testing", "Unit Testing", "Backward Compatibilty testing", "Service Update Testing"]
     },
     {
-        role: "Technical Writer / Contributor",
-        company: "Gitconnected",
+        role: "Technical Writer",
+        company: "Medium",
         duration: "July 2026 - Present",
         description: "Write technical articles on AI, machine learning, natural language processing & software engineering. Publish tutorials & guides covering technologies such as Angular, TypeScript, React, and software testing. Share technical insights & implementation experiences with the developer community.",
         tags: ["NLP", "Machine Learning", "Software Engineering","Guides & Tutorials", "Implementation Experiences"]

@@ -38,9 +38,9 @@ export default function Education() {
                         </div>
                     ))}
                 </div>
-                <div className="projects-footer" style={{ justifyContent: 'flex-end' }}>
+                {/* <div className="projects-footer" style={{ justifyContent: 'flex-end' }}>
                     <Link to="/skills" className="view-all-btn view-all-btn--outline">View Skills &amp; Certifications</Link>
-                </div>
+                </div> */}
             </div>
         </section>
     )

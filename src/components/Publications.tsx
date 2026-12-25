@@ -1,5 +1,6 @@
 import { parseBibtex } from '../utils/parseBibtex'
 import { bibtexEntries } from '../data/publications'
+import Citations from './Citations'
 
 const typeLabel: Record<string, string> = {
     inproceedings: 'Conference',
@@ -21,6 +22,7 @@ export default function Publications() {
                             <div className="pub-meta">
                                 <span className="pub-type">{typeLabel[pub.type] ?? pub.type}</span>
                                 <span className="pub-year">{pub.year}</span>
+                                <Citations doi={pub.doi} url={pub.url} />           
                             </div>
                             <h3 className="pub-title">{pub.title}</h3>
                             <p className="pub-authors">{pub.author}</p>
