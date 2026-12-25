@@ -1,4 +1,3 @@
-import { Link } from 'react-router-dom'
 import { education } from '../data/education'
 
 export default function Education() {
